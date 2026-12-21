@@ -1,0 +1,3 @@
+gh auth login
+gh repo create diamond-scents --public --source . --remote origin --push
+gh api repos/{owner}/diamond-scents/pages -X POST -f 'source[branch]=main' -f 'source[path]=/'
