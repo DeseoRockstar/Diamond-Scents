@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101113">
+<title>Diamond Scents | Perfumería</title>
+<link rel="stylesheet" href="./styles.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<header class="header">
+  <a class="brand" href="#inicio" aria-label="Diamond Scents, inicio">
+    <svg viewBox="0 0 48 40" aria-hidden="true"><path d="M3 14 12 3h24l9 11-21 23L3 14Zm0 0h42M12 3l5 11 7 23 7-23 5-11M17 14l7-11 7 11"/></svg>
+    <span>DIAMOND <small>SCENTS</small></span>
+  </a>
+  <nav aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#catalogo">Catálogo</a></nav>
+  <button id="cart-open" class="cart-button" aria-label="Abrir carrito">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"/></svg>
+    <span>Carrito</span><b id="count">0</b>
+  </button>
+</header>
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-copy">
+    <div class="eyebrow"><i></i> PERFUMERÍA SELECTA</div>
+    <h1>El arte de dejar<br><em>una huella.</em></h1>
+    <p>Descubre fragancias que expresan tu estilo. Una selección de grandes casas de perfumería para cada ocasión.</p>
+    <a class="primary" href="#catalogo">Explorar catálogo <span>↗</span></a>
+    <div class="hero-index"><span>01</span><i></i> COLECCIÓN DIAMOND</div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <svg class="bottle-art" viewBox="0 0 480 510">
+      <defs>
+        <linearGradient id="cap" x1="0" x2="1"><stop stop-color="#24272e"/><stop offset=".18" stop-color="#737780"/><stop offset=".38" stop-color="#17191e"/><stop offset=".7" stop-color="#484b52"/><stop offset=".91" stop-color="#999da3"/><stop offset="1" stop-color="#24262a"/></linearGradient>
+        <linearGradient id="glass" x1="0" x2="1" y1=".1" y2=".9"><stop stop-color="#a4a9b2"/><stop offset=".06" stop-color="#34383f"/><stop offset=".18" stop-color="#15171c"/><stop offset=".52" stop-color="#24272e"/><stop offset=".8" stop-color="#090a0d"/><stop offset=".94" stop-color="#595e67"/><stop offset="1" stop-color="#a2a7ae"/></linearGradient>
+        <linearGradient id="edge" x1="0" x2="1"><stop stop-color="#868d96"/><stop offset=".22" stop-color="#2b3038"/><stop offset=".75" stop-color="#555b64"/><stop offset="1" stop-color="#c5c9ce"/></linearGradient>
+        <linearGradient id="shine" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e1e5ed" stop-opacity=".35"/><stop offset=".45" stop-color="#afb8c5" stop-opacity=".03"/><stop offset="1" stop-color="#d2d8e2" stop-opacity=".12"/></linearGradient>
+        <radialGradient id="glow"><stop stop-color="#a7b2c4" stop-opacity=".35"/><stop offset="1" stop-color="#a7b2c4" stop-opacity="0"/></radialGradient>
+        <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+      </defs>
+      <ellipse cx="245" cy="464" rx="186" ry="26" fill="#000" opacity=".7" filter="url(#blur)"/>
+      <ellipse cx="240" cy="440" rx="212" ry="58" fill="url(#glow)"/>
+      <path d="M196 66q44-18 88 0v92q-44 14-88 0Z" fill="url(#cap)" stroke="#737882" stroke-width="1.5"/>
+      <ellipse cx="240" cy="66" rx="44" ry="9" fill="#4a4e56" stroke="#858a93"/>
+      <path d="M197 151q43 12 86 0v12q-43 12-86 0Z" fill="url(#edge)"/>
+      <path d="M192 164 120 194q-15 7-15 24v202q0 15 17 21l118 25 118-25q17-6 17-21V218q0-17-15-24l-72-30q-48 13-96 0Z" fill="url(#glass)" stroke="#818791" stroke-width="2"/>
+      <path d="m120 205 120 24 120-24-72-34q-48 13-96 0Z" fill="url(#shine)" stroke="#626873"/>
+      <path d="M120 205v215l120 31 120-31V205l-120 24Z" fill="none" stroke="url(#edge)" stroke-width="3"/>
+      <path d="m120 420 120 31 120-31-12 18-108 25-108-25Z" fill="url(#shine)"/>
+      <path d="M137 219v191l91 26V237Z" fill="url(#shine)"/>
+      <rect x="162" y="264" width="156" height="105" rx="2" fill="#111216" stroke="#777d87"/>
+      <rect x="167" y="269" width="146" height="95" rx="1" fill="none" stroke="#424750"/>
+      <g fill="none" stroke="#c4c9d1" stroke-width="1.4"><path d="m220 294 8-9h24l8 9-20 20-20-20Zm0 0h40m-32-9 5 9 7 20 7-20 5-9"/></g>
+      <text x="240" y="333" text-anchor="middle" fill="#e4e7ed" font-family="Georgia,serif" font-size="15" letter-spacing="3">DIAMOND</text>
+      <text x="240" y="350" text-anchor="middle" fill="#aab0ba" font-family="Arial,sans-serif" font-size="8" letter-spacing="3">SCENTS</text>
+    </svg>
+    <span class="art-caption">DIAMOND SCENTS · ESTUDIO</span>
+  </div>
+</section>
+<section class="catalog" id="catalogo">
+  <div class="section-head"><div><div class="eyebrow"><i></i> NUESTRA SELECCIÓN</div><h2>Catálogo de perfumes</h2></div><p id="result-count" aria-live="polite"></p></div>
+  <div class="filters">
+    <label class="search"><span>Buscar</span><input id="search" type="search" placeholder="Perfume, marca o nota…"></label>
+    <label><span>Marca</span><select id="brand-filter"><option value="">Todas las marcas</option></select></label>
+    <label><span>Género</span><select id="gender-filter"><option value="">Todos</option><option>Femenino</option><option>Masculino</option><option>Unisex</option></select></label>
+    <button id="clear" class="subtle">Limpiar</button>
+  </div>
+  <div id="products" class="grid" aria-live="polite"></div>
+  <button id="more" class="subtle more" hidden>Ver más perfumes</button>
+</section>
+</main>
+<footer><span>DIAMOND SCENTS</span><a href="#inicio">Volver al inicio ↑</a></footer>
+<dialog id="detail"><button class="close" data-close="detail" aria-label="Cerrar ficha">×</button><div id="detail-body"></div></dialog>
+<dialog id="cart"><button class="close" data-close="cart" aria-label="Cerrar carrito">×</button>
+<h2>Tu carrito</h2><div id="cart-items"></div>
+<form id="order-form"><label>Nombre del cliente<input id="customer" required maxlength="100" autocomplete="name" placeholder="Tu nombre"></label>
+<p id="total"></p><button class="primary" type="submit">Hacer pedido por WhatsApp ↗</button></form></dialog>
+</body>
+</html>
