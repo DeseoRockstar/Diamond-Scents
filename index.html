@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101113">
+<title>Diamond Scents | Tu estilo, tu esencia · Perfumes originales</title>
+<meta name="description" content="Perfumes 100% originales con hasta 40% de descuento según la cantidad y el producto. Atención personal por WhatsApp. Tu estilo, tu esencia.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Diamond Scents">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Diamond Scents | Tu estilo, tu esencia">
+<meta property="og:description" content="Perfumes 100% originales con hasta 40% de descuento según la cantidad y el producto. Pregunta por tu descuento por WhatsApp.">
+<meta property="og:image" content="./assets/logo/marca-web.png">
+<meta property="og:image:alt" content="Logo de Diamond Scents: monograma sobre fondo texturizado gris">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Diamond Scents | Tu estilo, tu esencia">
+<meta name="twitter:description" content="Perfumes 100% originales con hasta 40% de descuento según la cantidad y el producto. Pregunta por tu descuento por WhatsApp.">
+<meta name="twitter:image" content="./assets/logo/marca-web.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./assets/logo/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="./assets/logo/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="./assets/logo/apple-touch-icon.png">
+<link rel="stylesheet" href="./styles.css">
+<script defer src="./app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#catalogo">Saltar al catálogo</a>
+
+<div class="topbar" role="region" aria-label="Promoción vigente"><span>Hasta 40% de descuento · Perfumes 100% originales</span><span class="topbar-cta"> · Pregunta por tu descuento</span></div>
+
+<header class="header">
+  <a class="brand" href="#inicio" aria-label="Diamond Scents, inicio">
+    <img class="brand-logo" src="./assets/logo/marca-web.png" alt="" width="52" height="52" decoding="async">
+    <span class="brand-word">DIAMOND <small>SCENTS</small></span>
+  </a>
+  <nav class="nav" aria-label="Navegación principal">
+    <a href="#inicio">Inicio</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#confianza">Confianza</a>
+  </nav>
+  <button id="cart-open" class="cart-button" type="button" aria-label="Abrir carrito">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 8h12l1.2 12.2a1 1 0 0 1-1 1.1H5.8a1 1 0 0 1-1-1.1L6 8Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <span class="cart-label">Carrito</span>
+    <b id="count" class="count" aria-live="polite" aria-atomic="true">0</b>
+  </button>
+</header>
+
+<main>
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><i aria-hidden="true"></i>PERFUMERÍA SELECTA · 100% ORIGINAL</p>
+      <h1 id="hero-title">Tu estilo,<br><em>tu esencia.</em></h1>
+      <p class="hero-sub">Perfumes 100% originales de las casas que amas, con hasta 40% de descuento según la cantidad y el producto. Explora la colección y pregunta por tu descuento por WhatsApp.</p>
+      <div class="hero-actions">
+        <a class="primary" href="#catalogo">Explorar catálogo</a>
+        <a class="btn-outline" href="https://wa.me/525566775699?text=Hola%2C%20me%20interesa%20un%20perfume%20de%20Diamond%20Scents.%20%C2%BFMe%20ayudan%20con%20el%20precio%20y%20la%20disponibilidad%3F" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+      </div>
+      <p class="hero-index"><span>01</span><i aria-hidden="true"></i>COLECCIÓN DIAMOND</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <span class="hero-halo"></span>
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <svg class="bottle-art" viewBox="0 0 480 510" focusable="false" role="presentation">
+        <defs>
+          <linearGradient id="cap" x1="0" x2="1"><stop stop-color="#24272e"/><stop offset=".18" stop-color="#737780"/><stop offset=".38" stop-color="#17191e"/><stop offset=".7" stop-color="#484b52"/><stop offset=".91" stop-color="#999da3"/><stop offset="1" stop-color="#24262a"/></linearGradient>
+          <linearGradient id="glass" x1="0" x2="1" y1=".1" y2=".9"><stop stop-color="#a4a9b2"/><stop offset=".06" stop-color="#34383f"/><stop offset=".18" stop-color="#15171c"/><stop offset=".52" stop-color="#24272e"/><stop offset=".8" stop-color="#090a0d"/><stop offset=".94" stop-color="#595e67"/><stop offset="1" stop-color="#a2a7ae"/></linearGradient>
+          <linearGradient id="edge" x1="0" x2="1"><stop stop-color="#868d96"/><stop offset=".22" stop-color="#2b3038"/><stop offset=".75" stop-color="#555b64"/><stop offset="1" stop-color="#c5c9ce"/></linearGradient>
+          <linearGradient id="shine" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#e1e5ed" stop-opacity=".35"/><stop offset=".45" stop-color="#afb8c5" stop-opacity=".03"/><stop offset="1" stop-color="#d2d8e2" stop-opacity=".12"/></linearGradient>
+          <radialGradient id="glow"><stop stop-color="#d9bd8b" stop-opacity=".32"/><stop offset="1" stop-color="#d9bd8b" stop-opacity="0"/></radialGradient>
+          <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+        </defs>
+        <ellipse cx="245" cy="464" rx="186" ry="26" fill="#000" opacity=".7" filter="url(#blur)"/>
+        <ellipse cx="240" cy="440" rx="212" ry="58" fill="url(#glow)"/>
+        <path d="M196 66q44-18 88 0v92q-44 14-88 0Z" fill="url(#cap)" stroke="#737882" stroke-width="1.5"/>
+        <ellipse cx="240" cy="66" rx="44" ry="9" fill="#4a4e56" stroke="#858a93"/>
+        <path d="M197 151q43 12 86 0v12q-43 12-86 0Z" fill="url(#edge)"/>
+        <path d="M192 164 120 194q-15 7-15 24v202q0 15 17 21l118 25 118-25q17-6 17-21V218q0-17-15-24l-72-30q-48 13-96 0Z" fill="url(#glass)" stroke="#818791" stroke-width="2"/>
+        <path d="m120 205 120 24 120-24-72-34q-48 13-96 0Z" fill="url(#shine)" stroke="#626873"/>
+        <path d="M120 205v215l120 31 120-31V205l-120 24Z" fill="none" stroke="url(#edge)" stroke-width="3"/>
+        <path d="m120 420 120 31 120-31-12 18-108 25-108-25Z" fill="url(#shine)"/>
+        <path d="M137 219v191l91 26V237Z" fill="url(#shine)"/>
+        <rect x="162" y="264" width="156" height="105" rx="2" fill="#111216" stroke="#a98d5f"/>
+        <rect x="167" y="269" width="146" height="95" rx="1" fill="none" stroke="#3c3f47"/>
+        <g fill="none" stroke="#d9bd8b" stroke-width="1.4"><path d="m220 294 8-9h24l8 9-20 20-20-20Zm0 0h40m-32-9 5 9 7 20 7-20 5-9"/></g>
+        <text x="240" y="333" text-anchor="middle" fill="#f0dbb2" font-family="Georgia,serif" font-size="15" letter-spacing="3">DIAMOND</text>
+        <text x="240" y="350" text-anchor="middle" fill="#b99a66" font-family="Arial,sans-serif" font-size="8" letter-spacing="3">SCENTS</text>
+      </svg>
+      <span class="art-caption">DIAMOND SCENTS · TU ESTILO, TU ESENCIA</span>
+    </div>
+  </section>
+
+  <section class="price-band" aria-label="Aviso de precios">
+    <div class="price-band-inner">
+      <span class="info-icon" aria-hidden="true">i</span>
+      <p class="precio-aviso" role="note">Los precios mostrados son tentativos y pueden bajar según la cantidad y el producto. ¡Pregunta por tu descuento!</p>
+    </div>
+  </section>
+
+  <section class="brands" id="marcas" aria-labelledby="brands-title" hidden>
+    <div class="wrap">
+      <div class="brands-head">
+        <div>
+          <p class="eyebrow"><i aria-hidden="true"></i>CASAS QUE AMAMOS</p>
+          <h2 id="brands-title" class="section-title">Explora por marca</h2>
+        </div>
+        <p class="section-sub">Toca una marca para ver sus perfumes en el catálogo.</p>
+      </div>
+    </div>
+    <div class="brands-marquee" id="brands-marquee" role="group" aria-label="Marcas disponibles">
+      <div class="brands-track" id="brands-track"></div>
+    </div>
+  </section>
+
+  <section class="showcase" id="mas-vendidos" aria-labelledby="best-title" hidden>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><i aria-hidden="true"></i><span id="best-eyebrow">FAVORITOS DE LA CASA</span></p>
+          <h2 id="best-title" class="section-title">Selección destacada</h2>
+        </div>
+        <p class="section-sub" id="best-sub">Una muestra elegida de la colección.</p>
+      </div>
+      <div class="grid" id="best-grid"></div>
+    </div>
+  </section>
+
+  <section class="showcase showcase-alt" id="nuevos" aria-labelledby="new-title" hidden>
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><i aria-hidden="true"></i><span id="new-eyebrow">MÁS OPCIONES</span></p>
+          <h2 id="new-title" class="section-title">Explora la colección</h2>
+        </div>
+        <p class="section-sub" id="new-sub">Otras fragancias de la colección para descubrir.</p>
+      </div>
+      <div class="grid" id="new-grid"></div>
+    </div>
+  </section>
+
+  <section class="catalog" id="catalogo" aria-labelledby="catalog-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow"><i aria-hidden="true"></i>NUESTRA SELECCIÓN</p>
+          <h2 id="catalog-title" class="section-title">Catálogo de perfumes</h2>
+        </div>
+        <p class="section-sub">Explora por marca, género o notas. Toca la foto de un perfume para abrir su vista rápida.</p>
+      </div>
+
+      <div class="filters-panel">
+        <div class="filters" role="search" aria-label="Filtrar catálogo">
+          <label class="field search-field" for="search">
+            <span>Buscar</span>
+            <span class="input-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.2 4.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              <input id="search" type="search" placeholder="Perfume, marca o nota…" autocomplete="off" spellcheck="false">
+            </span>
+          </label>
+          <label class="field field-brand" for="brand-filter">
+            <span>Marca</span>
+            <select id="brand-filter"><option value="">Todas las marcas</option></select>
+          </label>
+          <label class="field field-gender" for="gender-filter">
+            <span>Género</span>
+            <select id="gender-filter">
+              <option value="">Todos</option>
+              <option value="Femenino">Femenino</option>
+              <option value="Masculino">Masculino</option>
+              <option value="Unisex">Unisex</option>
+            </select>
+          </label>
+          <label class="field field-avail" for="avail-filter">
+            <span>Disponibilidad</span>
+            <select id="avail-filter">
+              <option value="">Todos</option>
+              <option value="disponibles">Solo disponibles</option>
+              <option value="agotados">No disponibles</option>
+            </select>
+          </label>
+          <label class="field field-price" for="price-min">
+            <span>Precio mínimo (MXN)</span>
+            <input id="price-min" type="number" min="0" step="50" inputmode="numeric" placeholder="0">
+          </label>
+          <label class="field field-price" for="price-max">
+            <span>Precio máximo (MXN)</span>
+            <input id="price-max" type="number" min="0" step="50" inputmode="numeric" placeholder="Sin límite">
+          </label>
+          <label class="field field-sort" for="sort-filter">
+            <span>Ordenar por</span>
+            <select id="sort-filter">
+              <option value="relevancia">Relevancia</option>
+              <option value="precio-asc">Precio: menor a mayor</option>
+              <option value="precio-desc">Precio: mayor a menor</option>
+              <option value="nombre">Nombre: A–Z</option>
+            </select>
+          </label>
+          <div class="filter-actions">
+            <button id="fav-filter" class="chip-btn" type="button" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 7.9 3.4 4.5 6.9 4.5c2 0 3.7 1.1 5.1 3 1.4-1.9 3.1-3 5.1-3 3.5 0 5.5 3.4 4.2 6.8-1.8 4.6-9.3 9.2-9.3 9.2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+              <span>Solo favoritos</span>
+              <span class="pill" id="fav-count">0</span>
+            </button>
+            <button id="clear" class="ghost-btn" type="button">Limpiar filtros</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="results-bar">
+        <p id="result-count" class="result-count" role="status" aria-live="polite" aria-atomic="true">Cargando catálogo…</p>
+        <p class="results-hint">Precios en pesos mexicanos (MXN).</p>
+      </div>
+
+      <div id="products" class="grid" aria-live="polite"></div>
+      <button id="more" class="more" type="button" hidden>Ver más perfumes</button>
+    </div>
+  </section>
+
+  <section class="trust" id="confianza" aria-labelledby="trust-title">
+    <div class="wrap">
+      <div class="section-head section-head-center">
+        <div>
+          <p class="eyebrow eyebrow-center"><i aria-hidden="true"></i>POR QUÉ DIAMOND SCENTS<i aria-hidden="true"></i></p>
+          <h2 id="trust-title" class="section-title">Compra con confianza</h2>
+          <p class="section-sub">Lo que puedes esperar de nosotros antes, durante y después de tu pedido.</p>
+        </div>
+      </div>
+      <div class="trust-grid">
+        <article class="trust-card">
+          <span class="trust-num" aria-hidden="true">01</span>
+          <div class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3 5 9l7 12 7-12-7-6Zm0 0v18M5 9h14M9 9l3 12 3-12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Perfumes 100% originales</h3>
+          <p>Seleccionamos fragancias originales de casas reconocidas. Si tienes dudas sobre una presentación, su origen o su disponibilidad, pregúntanos antes de comprar.</p>
+        </article>
+        <article class="trust-card">
+          <span class="trust-num" aria-hidden="true">02</span>
+          <div class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false"><path d="M3 7h11v9H3V7Zm11 3h4l3 3v3h-7v-6ZM7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4Zm10 0a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Envíos coordinados contigo</h3>
+          <p>Acordamos por WhatsApp la forma, el tiempo y el costo de envío según tu ciudad y el tamaño de tu pedido.</p>
+        </article>
+        <article class="trust-card">
+          <span class="trust-num" aria-hidden="true">03</span>
+          <div class="trust-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-3.9A8 8 0 1 1 20 12Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M8.5 9.5c0 3 2.5 5.5 5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Atención personal por WhatsApp</h3>
+          <p>Te ayudamos a elegir, confirmamos existencias y resolvemos tus dudas antes de que pagues. Escríbenos y te respondemos por WhatsApp.</p>
+        </article>
+      </div>
+      <div class="trust-cta">
+        <p>Elige tus fragancias, escríbenos por WhatsApp y confirma tu precio final.</p>
+        <a class="btn-outline" href="https://wa.me/525566775699?text=Hola%2C%20me%20interesa%20un%20perfume%20de%20Diamond%20Scents.%20%C2%BFMe%20ayudan%20con%20el%20precio%20y%20la%20disponibilidad%3F" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="pie">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img class="footer-logo" src="./assets/logo/marca-web.png" alt="" width="44" height="44" loading="lazy" decoding="async">
+          <div>
+            <strong>DIAMOND SCENTS</strong>
+            <p class="footer-slogan">Tu estilo, tu esencia.</p>
+          </div>
+        </div>
+        <p class="footer-note">Perfumes 100% originales con hasta 40% de descuento según la cantidad y el producto.</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Precios tentativos</h2>
+        <p class="precio-aviso">Los precios mostrados son tentativos y pueden bajar según la cantidad y el producto. ¡Pregunta por tu descuento!</p>
+      </div>
+      <div class="footer-col">
+        <h2 class="footer-title">Atención y navegación</h2>
+        <nav class="footer-links" aria-label="Enlaces del pie de página">
+          <a href="https://wa.me/525566775699?text=Hola%2C%20me%20interesa%20un%20perfume%20de%20Diamond%20Scents.%20%C2%BFMe%20ayudan%20con%20el%20precio%20y%20la%20disponibilidad%3F" target="_blank" rel="noopener">Pregunta por tu descuento por WhatsApp</a>
+          <a href="#inicio">Volver al inicio ↑</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Diamond Scents. Todos los derechos reservados.</span>
+      <span>Tu estilo, tu esencia · Perfumes 100% originales</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/525566775699?text=Hola%2C%20me%20interesa%20un%20perfume%20de%20Diamond%20Scents.%20%C2%BFMe%20ayudan%20con%20el%20precio%20y%20la%20disponibilidad%3F" target="_blank" rel="noopener" aria-label="Abrir WhatsApp para preguntar por tu descuento" title="¿Dudas? Escríbenos por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.2A8.8 8.8 0 0 0 4.4 16.5L3.3 20.7l4.3-1.1A8.8 8.8 0 1 0 12 3.2Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.6 8.9c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .6.5l.7 1.7c.1.2.1.4 0 .6l-.5.7c-.2.2-.2.4-.1.6.4.8 1.5 1.9 2.7 2.4.2.1.5.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.3.1.5.3.5.6 0 .6-.3 1.6-1 2-.5.3-1.2.4-2 .3-1.4-.2-3.6-1.3-5-2.9-1.1-1.2-1.8-2.6-1.9-3.7-.1-.9.1-1.7.3-2.2Z" fill="currentColor"/></svg>
+  <span class="wa-long">Pregunta por tu descuento</span>
+  <span class="wa-short">WhatsApp</span>
+</a>
+
+<div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<dialog id="quick" class="quick-modal" aria-label="Vista rápida"></dialog>
+
+<dialog id="cart" class="cart-panel" aria-labelledby="cart-title">
+  <div class="cart-head">
+    <div>
+      <p class="eyebrow">DIAMOND SCENTS</p>
+      <h2 id="cart-title">Tu carrito</h2>
+      <p id="cart-count" class="cart-count" aria-live="polite" aria-atomic="true">0 perfumes</p>
+    </div>
+    <button class="modal-close" type="button" data-close="cart" aria-label="Cerrar carrito">×</button>
+  </div>
+  <div class="cart-notice">
+    <span class="info-icon" aria-hidden="true">i</span>
+    <p class="precio-aviso" role="note">Los precios mostrados son tentativos y pueden bajar según la cantidad y el producto. ¡Pregunta por tu descuento!</p>
+  </div>
+  <div class="cart-scroll">
+    <div id="cart-empty" class="cart-empty" hidden>
+      <span class="empty-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" focusable="false"><path d="M6 8h12l1.2 12.2a1 1 0 0 1-1 1.1H5.8a1 1 0 0 1-1-1.1L6 8Z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+      </span>
+      <p class="cart-empty-title">Tu carrito está vacío.</p>
+      <p class="cart-empty-text">Explora el catálogo y añade tu próxima fragancia.</p>
+      <button class="primary" type="button" data-goto-catalog>Explorar catálogo</button>
+      <button class="link-btn" type="button" data-close="cart">Seguir comprando</button>
+    </div>
+    <div id="cart-filled" hidden>
+      <div class="cart-list-head">
+        <span id="cart-items-label">Tus perfumes</span>
+        <button id="cart-clear" class="link-btn danger" type="button" data-clear-cart>Vaciar carrito</button>
+      </div>
+      <ul id="cart-items" class="cart-items" aria-labelledby="cart-items-label"></ul>
+      <div class="cart-summary">
+        <div class="total-row">
+          <span id="total-label" class="total-label">Total tentativo</span>
+          <strong id="total" class="total-value">$0.00</strong>
+        </div>
+        <fieldset id="zone-fieldset" class="zone">
+          <legend>Zona de entrega</legend>
+          <p class="hint" id="zone-hint">Elige tu zona para calcular tu envío.</p>
+          <div class="zone-options">
+            <label class="zone-opt"><input type="radio" name="zone" value="cdmx"><span><b>CDMX</b><small>Envío gratis desde 2 perfumes</small></span></label>
+            <label class="zone-opt"><input type="radio" name="zone" value="resto"><span><b>Resto del país</b><small>Envío gratis desde 5 perfumes</small></span></label>
+          </div>
+        </fieldset>
+        <div id="shipping-box" class="shipping">
+          <div class="shipping-top">
+            <p id="shipping-text" class="shipping-text">Elige tu zona de entrega para calcular tu envío.</p>
+            <span id="free-badge" class="free-badge" hidden>ENVÍO GRATIS</span>
+          </div>
+          <div id="ship-progress" class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="2" aria-valuenow="0" aria-label="Progreso para envío gratis"><span id="ship-bar" class="progress-bar"></span></div>
+          <p id="shipping-note" class="shipping-note">Envío gratis desde 2 perfumes en CDMX y desde 5 perfumes a Resto del país.</p>
+        </div>
+        <form id="order-form" novalidate>
+          <label class="field" for="customer">
+            <span>Tu nombre</span>
+            <input id="customer" name="customer" type="text" required maxlength="100" autocomplete="name" placeholder="Tu nombre" aria-describedby="customer-help">
+          </label>
+          <p id="customer-help" class="hint">Lo usamos para identificar tu pedido en WhatsApp.</p>
+          <p id="order-error" class="form-error" role="alert" hidden></p>
+          <button class="primary wa-btn" type="submit">Finalizar pedido por WhatsApp</button>
+          <p class="hint">Se abrirá WhatsApp con tu pedido para confirmar disponibilidad, precio final y envío.</p>
+        </form>
+        <button class="link-btn" type="button" data-close="cart">Seguir comprando</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>

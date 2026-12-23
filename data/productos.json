@@ -1,0 +1,1454 @@
+[
+  {
+    "id": "dior-sauvage-eau-de-parfum",
+    "marca": "Dior",
+    "nombre": "Sauvage",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.4 oz",
+    "notas": [
+      "bergamota",
+      "pimienta",
+      "vainilla"
+    ],
+    "descripcion": "El matiz de bergamota da paso a la presencia de pimienta. Un fondo de vainilla completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/dior/dior-sauvage-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/sauvage-eau-de-parfum-xlsImpprod17941005",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2525854"
+  },
+  {
+    "id": "dior-miss-dior-eau-de-parfum",
+    "marca": "Dior",
+    "nombre": "Miss Dior",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.4 oz",
+    "notas": [
+      "rosa",
+      "peonía",
+      "vainilla"
+    ],
+    "descripcion": "Una fragancia donde rosa y peonía dibujan el carácter principal, con vainilla como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/dior/dior-miss-dior-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/miss-dior-eau-de-parfum-pimprod2060794",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2658951"
+  },
+  {
+    "id": "dior-sauvage-eau-de-toilette",
+    "marca": "Dior",
+    "nombre": "Sauvage",
+    "genero": "Masculino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "1.0 oz",
+    "notas": [
+      "bergamota",
+      "pimienta de Sichuan",
+      "ambroxán"
+    ],
+    "descripcion": "Su perfil reúne bergamota, pimienta de Sichuan y ambroxán en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/dior/dior-sauvage-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/sauvage-eau-de-toilette-pimprod2022740",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2299553"
+  },
+  {
+    "id": "dior-sauvage-elixir-elixir",
+    "marca": "Dior",
+    "nombre": "Sauvage Elixir",
+    "genero": "Masculino",
+    "concentracion": "Elixir",
+    "tamano": "3.4 oz",
+    "notas": [
+      "canela",
+      "lavanda",
+      "sándalo"
+    ],
+    "descripcion": "Una lectura de canela con acentos de lavanda y un cierre marcado por sándalo.",
+    "precio": null,
+    "imagen": "assets/img/dior/dior-sauvage-elixir-elixir.webp",
+    "fuente": "https://www.ulta.com/p/sauvage-elixir-pimprod2027461",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2600700"
+  },
+  {
+    "id": "dior-miss-dior-blooming-bouquet-eau-de-toilette",
+    "marca": "Dior",
+    "nombre": "Miss Dior Blooming Bouquet",
+    "genero": "Femenino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "3.4 oz",
+    "notas": [
+      "peonía",
+      "rosa",
+      "almizcle blanco"
+    ],
+    "descripcion": "En esta composición, peonía aporta el primer acento y rosa acompaña la presencia de almizcle blanco.",
+    "precio": null,
+    "imagen": "assets/img/dior/dior-miss-dior-blooming-bouquet-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/miss-dior-blooming-bouquet-eau-de-toilette-xlsImpprod13231193",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2604917"
+  },
+  {
+    "id": "yves-saint-laurent-myslf-eau-de-parfum",
+    "marca": "Yves Saint Laurent",
+    "nombre": "MYSLF",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.3 oz",
+    "notas": [
+      "flor de azahar",
+      "bergamota",
+      "maderas"
+    ],
+    "descripcion": "El matiz de flor de azahar da paso a la presencia de bergamota. Un fondo de maderas completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/yves-saint-laurent/yves-saint-laurent-myslf-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/myslf-eau-de-parfum-with-fresh-accord-warm-woods-pimprod2040826",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2614198"
+  },
+  {
+    "id": "yves-saint-laurent-y-eau-de-parfum",
+    "marca": "Yves Saint Laurent",
+    "nombre": "Y",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.3 oz",
+    "notas": [
+      "manzana",
+      "salvia",
+      "maderas ámbar"
+    ],
+    "descripcion": "Una fragancia donde manzana y salvia dibujan el carácter principal, con maderas ámbar como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/yves-saint-laurent/yves-saint-laurent-y-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/y-eau-de-parfum-with-fresh-geranium-sensual-woods-pimprod2000239",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2534072"
+  },
+  {
+    "id": "yves-saint-laurent-libre-eau-de-parfum",
+    "marca": "Yves Saint Laurent",
+    "nombre": "Libre",
+    "genero": "Femenino",
+    "concentracion": "Eau De Parfum",
+    "tamano": "3.0 oz",
+    "notas": [
+      "lavanda",
+      "flor de azahar",
+      "vainilla"
+    ],
+    "descripcion": "Su perfil reúne lavanda, flor de azahar y vainilla en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/yves-saint-laurent/yves-saint-laurent-libre-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/libre-eau-de-parfum-with-orange-blossom-lavender-pimprod2008599",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2553366"
+  },
+  {
+    "id": "yves-saint-laurent-libre-eau-de-parfum-intense",
+    "marca": "Yves Saint Laurent",
+    "nombre": "Libre",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum Intense",
+    "tamano": "3.0 oz",
+    "notas": [
+      "lavanda",
+      "orquídea",
+      "vainilla"
+    ],
+    "descripcion": "Una lectura de lavanda con acentos de orquídea y un cierre marcado por vainilla.",
+    "precio": null,
+    "imagen": "assets/img/yves-saint-laurent/yves-saint-laurent-libre-eau-de-parfum-intense.webp",
+    "fuente": "https://www.ulta.com/p/libre-eau-de-parfum-intense-pimprod2018118",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2569352"
+  },
+  {
+    "id": "yves-saint-laurent-black-opium-eau-de-parfum",
+    "marca": "Yves Saint Laurent",
+    "nombre": "Black Opium",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.0 oz",
+    "notas": [
+      "café",
+      "flores blancas",
+      "vainilla"
+    ],
+    "descripcion": "En esta composición, café aporta el primer acento y flores blancas acompaña la presencia de vainilla.",
+    "precio": null,
+    "imagen": "assets/img/yves-saint-laurent/yves-saint-laurent-black-opium-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/black-opium-eau-de-parfum-with-coffee-white-flowers-xlsImpprod12951153",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2292759"
+  },
+  {
+    "id": "jean-paul-gaultier-le-male-le-parfum-le-parfum",
+    "marca": "Jean Paul Gaultier",
+    "nombre": "Le Male Le Parfum",
+    "genero": "Masculino",
+    "concentracion": "Le Parfum",
+    "tamano": "4.2 oz",
+    "notas": [
+      "cardamomo",
+      "lavanda",
+      "vainilla"
+    ],
+    "descripcion": "El matiz de cardamomo da paso a la presencia de lavanda. Un fondo de vainilla completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/jean-paul-gaultier/jean-paul-gaultier-le-male-le-parfum-le-parfum.webp",
+    "fuente": "https://www.ulta.com/p/le-male-le-parfum-pimprod2023265",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2581247"
+  },
+  {
+    "id": "jean-paul-gaultier-le-male-elixir-elixir",
+    "marca": "Jean Paul Gaultier",
+    "nombre": "Le Male Elixir",
+    "genero": "Masculino",
+    "concentracion": "Elixir",
+    "tamano": "4.2 oz",
+    "notas": [
+      "lavanda",
+      "miel",
+      "haba tonka"
+    ],
+    "descripcion": "Una fragancia donde lavanda y miel dibujan el carácter principal, con haba tonka como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/jean-paul-gaultier/jean-paul-gaultier-le-male-elixir-elixir.webp",
+    "fuente": "https://www.ulta.com/p/le-male-elixir-with-lavender-tonka-bean-pimprod2041722",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2616350"
+  },
+  {
+    "id": "jean-paul-gaultier-le-beau-eau-de-toilette",
+    "marca": "Jean Paul Gaultier",
+    "nombre": "Le Beau",
+    "genero": "Masculino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "4.2 oz",
+    "notas": [
+      "bergamota",
+      "coco",
+      "haba tonka"
+    ],
+    "descripcion": "Su perfil reúne bergamota, coco y haba tonka en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/jean-paul-gaultier/jean-paul-gaultier-le-beau-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/le-beau-eau-de-toilette-pimprod2045710",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2628301"
+  },
+  {
+    "id": "jean-paul-gaultier-le-beau-le-parfum-le-parfum",
+    "marca": "Jean Paul Gaultier",
+    "nombre": "Le Beau Le Parfum",
+    "genero": "Masculino",
+    "concentracion": "Le Parfum",
+    "tamano": "4.2 oz",
+    "notas": [
+      "piña",
+      "coco",
+      "haba tonka"
+    ],
+    "descripcion": "Una lectura de piña con acentos de coco y un cierre marcado por haba tonka.",
+    "precio": null,
+    "imagen": "assets/img/jean-paul-gaultier/jean-paul-gaultier-le-beau-le-parfum-le-parfum.webp",
+    "fuente": "https://www.ulta.com/p/le-beau-le-parfum-pimprod2053447",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2646384"
+  },
+  {
+    "id": "jean-paul-gaultier-gaultier-divine-eau-de-parfum",
+    "marca": "Jean Paul Gaultier",
+    "nombre": "Gaultier Divine",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.4 oz",
+    "notas": [
+      "sal marina",
+      "lirio",
+      "merengue"
+    ],
+    "descripcion": "En esta composición, sal marina aporta el primer acento y lirio acompaña la presencia de merengue.",
+    "precio": null,
+    "imagen": "assets/img/jean-paul-gaultier/jean-paul-gaultier-gaultier-divine-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/gaultier-divine-eau-de-parfum-pimprod2043865",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2616349"
+  },
+  {
+    "id": "versace-bright-crystal-eau-de-toilette",
+    "marca": "Versace",
+    "nombre": "Bright Crystal",
+    "genero": "Femenino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "3.0 oz",
+    "notas": [
+      "yuzu",
+      "peonía",
+      "almizcle"
+    ],
+    "descripcion": "El matiz de yuzu da paso a la presencia de peonía. Un fondo de almizcle completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/versace/versace-bright-crystal-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/bright-crystal-eau-de-toilette-VP12312",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2232873"
+  },
+  {
+    "id": "versace-eros-eau-de-toilette",
+    "marca": "Versace",
+    "nombre": "Eros",
+    "genero": "Masculino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "3.4 oz",
+    "notas": [
+      "menta",
+      "manzana verde",
+      "vainilla"
+    ],
+    "descripcion": "Una fragancia donde menta y manzana verde dibujan el carácter principal, con vainilla como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/versace/versace-eros-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/eros-eau-de-toilette-xlsImpprod5800032",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2265448"
+  },
+  {
+    "id": "versace-eros-eau-de-parfum",
+    "marca": "Versace",
+    "nombre": "Eros",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.4 oz",
+    "notas": [
+      "limón",
+      "menta",
+      "vainilla"
+    ],
+    "descripcion": "Su perfil reúne limón, menta y vainilla en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/versace/versace-eros-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/eros-eau-de-parfum-pimprod2019397",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2570220"
+  },
+  {
+    "id": "versace-dylan-purple-pour-femme-eau-de-parfum",
+    "marca": "Versace",
+    "nombre": "Dylan Purple Pour Femme",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.4 oz",
+    "notas": [
+      "pera",
+      "bergamota",
+      "maderas rubias"
+    ],
+    "descripcion": "Una lectura de pera con acentos de bergamota y un cierre marcado por maderas rubias.",
+    "precio": null,
+    "imagen": "assets/img/versace/versace-dylan-purple-pour-femme-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/dylan-purple-pour-femme-eau-de-parfum-pimprod2037859",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2608163"
+  },
+  {
+    "id": "versace-dylan-blue-eau-de-toilette",
+    "marca": "Versace",
+    "nombre": "Dylan Blue",
+    "genero": "Masculino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "1.7 oz",
+    "notas": [
+      "pomelo",
+      "pimienta negra",
+      "incienso"
+    ],
+    "descripcion": "En esta composición, pomelo aporta el primer acento y pimienta negra acompaña la presencia de incienso.",
+    "precio": null,
+    "imagen": "assets/img/versace/versace-dylan-blue-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/dylan-blue-eau-de-toilette-xlsImpprod14531023",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2500264"
+  },
+  {
+    "id": "valentino-donna-born-in-roma-eau-de-parfum",
+    "marca": "Valentino",
+    "nombre": "Donna Born in Roma",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.4 oz",
+    "notas": [
+      "jazmín sambac",
+      "cashmeran",
+      "vainilla"
+    ],
+    "descripcion": "El matiz de jazmín sambac da paso a la presencia de cashmeran. Un fondo de vainilla completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/valentino/valentino-donna-born-in-roma-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/donna-born-in-roma-eau-de-parfum-with-bourbon-vanilla-jasmine-pimprod2016295",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2568843"
+  },
+  {
+    "id": "valentino-uomo-born-in-roma-intense-eau-de-parfum",
+    "marca": "Valentino",
+    "nombre": "Uomo Born in Roma Intense",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.4 oz",
+    "notas": [
+      "lavanda",
+      "vainilla",
+      "vetiver"
+    ],
+    "descripcion": "Una fragancia donde lavanda y vainilla dibujan el carácter principal, con vetiver como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/valentino/valentino-uomo-born-in-roma-intense-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/uomo-born-in-roma-intense-eau-de-parfum-with-vanilla-pimprod2037333",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2607782"
+  },
+  {
+    "id": "valentino-uomo-born-in-roma-eau-de-toilette",
+    "marca": "Valentino",
+    "nombre": "Uomo Born in Roma",
+    "genero": "Masculino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "3.4 oz",
+    "notas": [
+      "violeta",
+      "jengibre",
+      "vetiver"
+    ],
+    "descripcion": "Su perfil reúne violeta, jengibre y vetiver en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/valentino/valentino-uomo-born-in-roma-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/uomo-born-in-roma-eau-de-toilette-pimprod2016297",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2568848"
+  },
+  {
+    "id": "valentino-donna-born-in-roma-coral-fantasy-eau-de-parfum",
+    "marca": "Valentino",
+    "nombre": "Donna Born In Roma Coral Fantasy",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.4 oz",
+    "notas": [
+      "kiwi",
+      "jazmín",
+      "ámbar"
+    ],
+    "descripcion": "Una lectura de kiwi con acentos de jazmín y un cierre marcado por ámbar.",
+    "precio": null,
+    "imagen": "assets/img/valentino/valentino-donna-born-in-roma-coral-fantasy-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/donna-born-in-roma-coral-fantasy-eau-de-parfum-pimprod2032201",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2595424"
+  },
+  {
+    "id": "valentino-donna-born-in-roma-intense-eau-de-parfum",
+    "marca": "Valentino",
+    "nombre": "Donna Born in Roma Intense",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.4 oz",
+    "notas": [
+      "vainilla",
+      "jazmín",
+      "benjuí"
+    ],
+    "descripcion": "En esta composición, vainilla aporta el primer acento y jazmín acompaña la presencia de benjuí.",
+    "precio": null,
+    "imagen": "assets/img/valentino/valentino-donna-born-in-roma-intense-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/donna-born-in-roma-intense-eau-de-parfum-pimprod2037332",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2607781"
+  },
+  {
+    "id": "prada-paradoxe-intense-eau-de-parfum",
+    "marca": "Prada",
+    "nombre": "Paradoxe Intense",
+    "genero": "Femenino",
+    "concentracion": "Eau De Parfum",
+    "tamano": "3.0 oz",
+    "notas": [
+      "neroli",
+      "jazmín",
+      "ámbar"
+    ],
+    "descripcion": "El matiz de neroli da paso a la presencia de jazmín. Un fondo de ámbar completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/prada/prada-paradoxe-intense-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/paradoxe-intense-eau-de-parfum-pimprod2040815",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2615496"
+  },
+  {
+    "id": "prada-paradoxe-eau-de-parfum",
+    "marca": "Prada",
+    "nombre": "Paradoxe",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.0 oz",
+    "notas": [
+      "pera",
+      "neroli",
+      "almizcle blanco"
+    ],
+    "descripcion": "Una fragancia donde pera y neroli dibujan el carácter principal, con almizcle blanco como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/prada/prada-paradoxe-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/paradoxe-eau-de-parfum-with-white-musk-amber-pimprod2034721",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2599792"
+  },
+  {
+    "id": "prada-candy-eau-de-parfum",
+    "marca": "Prada",
+    "nombre": "Candy",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "1.0 oz",
+    "notas": [
+      "caramelo",
+      "benjuí",
+      "almizcle"
+    ],
+    "descripcion": "Su perfil reúne caramelo, benjuí y almizcle en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/prada/prada-candy-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/candy-eau-de-parfum-xlsImpprod4630107",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2248964"
+  },
+  {
+    "id": "prada-luna-rossa-black-eau-de-parfum",
+    "marca": "Prada",
+    "nombre": "Luna Rossa Black",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.3 oz",
+    "notas": [
+      "bergamota",
+      "pachulí",
+      "ámbar"
+    ],
+    "descripcion": "Una lectura de bergamota con acentos de pachulí y un cierre marcado por ámbar.",
+    "precio": null,
+    "imagen": "assets/img/prada/prada-luna-rossa-black-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/luna-rossa-black-eau-de-parfum-xlsImpprod18731053",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2531582"
+  },
+  {
+    "id": "prada-luna-rossa-carbon-eau-de-toilette",
+    "marca": "Prada",
+    "nombre": "Luna Rossa Carbon",
+    "genero": "Masculino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "3.3 oz",
+    "notas": [
+      "bergamota",
+      "lavanda",
+      "ambroxán"
+    ],
+    "descripcion": "En esta composición, bergamota aporta el primer acento y lavanda acompaña la presencia de ambroxán.",
+    "precio": null,
+    "imagen": "assets/img/prada/prada-luna-rossa-carbon-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/luna-rossa-carbon-eau-de-toilette-xlsImpprod15781033",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2506278"
+  },
+  {
+    "id": "giorgio-armani-acqua-di-gio-eau-de-toilette",
+    "marca": "Giorgio Armani",
+    "nombre": "Acqua di Giò",
+    "genero": "Masculino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "1.6 oz",
+    "notas": [
+      "bergamota",
+      "notas marinas",
+      "cedro"
+    ],
+    "descripcion": "El matiz de bergamota da paso a la presencia de notas marinas. Un fondo de cedro completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/giorgio-armani/giorgio-armani-acqua-di-gio-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/acqua-di-gio-eau-de-toilette-fs356346",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2023546"
+  },
+  {
+    "id": "giorgio-armani-acqua-di-gio-profondo-eau-de-parfum",
+    "marca": "Giorgio Armani",
+    "nombre": "Acqua di Giò Profondo",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.3 oz",
+    "notas": [
+      "notas marinas",
+      "romero",
+      "pachulí"
+    ],
+    "descripcion": "Una fragancia donde notas marinas y romero dibujan el carácter principal, con pachulí como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/giorgio-armani/giorgio-armani-acqua-di-gio-profondo-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/acqua-di-gio-profondo-eau-de-parfum-pimprod2045660",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2626773"
+  },
+  {
+    "id": "giorgio-armani-my-way-eau-de-parfum",
+    "marca": "Giorgio Armani",
+    "nombre": "My Way",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.0 oz",
+    "notas": [
+      "flor de azahar",
+      "nardo",
+      "vainilla"
+    ],
+    "descripcion": "Su perfil reúne flor de azahar, nardo y vainilla en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/giorgio-armani/giorgio-armani-my-way-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/my-way-eau-de-parfum-pimprod2017056",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2569498"
+  },
+  {
+    "id": "giorgio-armani-acqua-di-gioia-eau-de-parfum",
+    "marca": "Giorgio Armani",
+    "nombre": "Acqua di Gioia",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "1.7 oz",
+    "notas": [
+      "lima",
+      "menta",
+      "jazmín"
+    ],
+    "descripcion": "Una lectura de lima con acentos de menta y un cierre marcado por jazmín.",
+    "precio": null,
+    "imagen": "assets/img/giorgio-armani/giorgio-armani-acqua-di-gioia-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/acqua-di-gioia-eau-de-parfum-xlsImpprod2570029",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2222170"
+  },
+  {
+    "id": "giorgio-armani-acqua-di-gio-eau-de-parfum-intense",
+    "marca": "Giorgio Armani",
+    "nombre": "Acqua Di Gio",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum Intense",
+    "tamano": "1.0 oz",
+    "notas": [
+      "bergamota",
+      "romero",
+      "pachulí"
+    ],
+    "descripcion": "En esta composición, bergamota aporta el primer acento y romero acompaña la presencia de pachulí.",
+    "precio": null,
+    "imagen": "assets/img/giorgio-armani/giorgio-armani-acqua-di-gio-eau-de-parfum-intense.webp",
+    "fuente": "https://www.ulta.com/p/acqua-di-gio-eau-de-parfum-intense-pimprod2058393",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2653819"
+  },
+  {
+    "id": "rabanne-1-million-eau-de-toilette",
+    "marca": "Rabanne",
+    "nombre": "1 Million",
+    "genero": "Masculino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "6.8 oz",
+    "notas": [
+      "mandarina",
+      "canela",
+      "cuero"
+    ],
+    "descripcion": "El matiz de mandarina da paso a la presencia de canela. Un fondo de cuero completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/rabanne/rabanne-1-million-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/1-million-eau-de-toilette-xlsImpprod5580085",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2276633"
+  },
+  {
+    "id": "rabanne-1-million-elixir-elixir",
+    "marca": "Rabanne",
+    "nombre": "1 Million Elixir",
+    "genero": "Masculino",
+    "concentracion": "Elixir",
+    "tamano": "3.4 oz",
+    "notas": [
+      "manzana",
+      "rosa",
+      "vainilla"
+    ],
+    "descripcion": "Una fragancia donde manzana y rosa dibujan el carácter principal, con vainilla como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/rabanne/rabanne-1-million-elixir-elixir.webp",
+    "fuente": "https://www.ulta.com/p/1-million-elixir-pimprod2031405",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2594080"
+  },
+  {
+    "id": "rabanne-invictus-eau-de-toilette",
+    "marca": "Rabanne",
+    "nombre": "Invictus",
+    "genero": "Masculino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "3.4 oz",
+    "notas": [
+      "pomelo",
+      "laurel",
+      "ámbar gris"
+    ],
+    "descripcion": "Su perfil reúne pomelo, laurel y ámbar gris en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/rabanne/rabanne-invictus-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/invictus-eau-de-toilette-xlsImpprod11251021",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2279388"
+  },
+  {
+    "id": "rabanne-invictus-victory-elixir-parfum-intense-elixir",
+    "marca": "Rabanne",
+    "nombre": "Invictus Victory Elixir Parfum Intense",
+    "genero": "Masculino",
+    "concentracion": "Elixir",
+    "tamano": "3.4 oz",
+    "notas": [
+      "pimienta negra",
+      "lavanda",
+      "vainilla"
+    ],
+    "descripcion": "Una lectura de pimienta negra con acentos de lavanda y un cierre marcado por vainilla.",
+    "precio": null,
+    "imagen": "assets/img/rabanne/rabanne-invictus-victory-elixir-parfum-intense-elixir.webp",
+    "fuente": "https://www.ulta.com/p/invictus-victory-elixir-parfum-intense-pimprod2037776",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2607902"
+  },
+  {
+    "id": "rabanne-million-gold-for-her-eau-de-parfum",
+    "marca": "Rabanne",
+    "nombre": "Million Gold for Her",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "1.7 oz",
+    "notas": [
+      "rosa",
+      "jazmín",
+      "ámbar salino"
+    ],
+    "descripcion": "En esta composición, rosa aporta el primer acento y jazmín acompaña la presencia de ámbar salino.",
+    "precio": null,
+    "imagen": "assets/img/rabanne/rabanne-million-gold-for-her-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/million-gold-her-eau-de-parfum-pimprod2049534",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2633409"
+  },
+  {
+    "id": "carolina-herrera-good-girl-eau-de-parfum",
+    "marca": "Carolina Herrera",
+    "nombre": "Good Girl",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "1.7 oz",
+    "notas": [
+      "almendra",
+      "jazmín",
+      "haba tonka"
+    ],
+    "descripcion": "El matiz de almendra da paso a la presencia de jazmín. Un fondo de haba tonka completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/carolina-herrera/carolina-herrera-good-girl-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/good-girl-eau-de-parfum-xlsImpprod16461053",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2515344"
+  },
+  {
+    "id": "carolina-herrera-good-girl-blush-eau-de-parfum",
+    "marca": "Carolina Herrera",
+    "nombre": "Good Girl Blush",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "2.7 oz",
+    "notas": [
+      "bergamota",
+      "peonía",
+      "vainilla"
+    ],
+    "descripcion": "Una fragancia donde bergamota y peonía dibujan el carácter principal, con vainilla como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/carolina-herrera/carolina-herrera-good-girl-blush-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/good-girl-blush-eau-de-parfum-pimprod2037334",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2607898"
+  },
+  {
+    "id": "carolina-herrera-very-good-girl-eau-de-parfum",
+    "marca": "Carolina Herrera",
+    "nombre": "Very Good Girl",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "0.34 oz",
+    "notas": [
+      "lichi",
+      "rosa",
+      "vainilla"
+    ],
+    "descripcion": "Su perfil reúne lichi, rosa y vainilla en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/carolina-herrera/carolina-herrera-very-good-girl-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/very-good-girl-eau-de-parfum-pimprod2025902",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2583474"
+  },
+  {
+    "id": "carolina-herrera-bad-boy-cobalt-eau-de-parfum",
+    "marca": "Carolina Herrera",
+    "nombre": "Bad Boy Cobalt",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.4 oz",
+    "notas": [
+      "pimienta",
+      "lavanda",
+      "madera de ámbar"
+    ],
+    "descripcion": "Una lectura de pimienta con acentos de lavanda y un cierre marcado por madera de ámbar.",
+    "precio": null,
+    "imagen": "assets/img/carolina-herrera/carolina-herrera-bad-boy-cobalt-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/bad-boy-cobalt-eau-de-parfum-pimprod2031339",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2594082"
+  },
+  {
+    "id": "carolina-herrera-bad-boy-eau-de-toilette",
+    "marca": "Carolina Herrera",
+    "nombre": "Bad Boy",
+    "genero": "Masculino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "3.4 oz",
+    "notas": [
+      "pimienta",
+      "cacao",
+      "haba tonka"
+    ],
+    "descripcion": "En esta composición, pimienta aporta el primer acento y cacao acompaña la presencia de haba tonka.",
+    "precio": null,
+    "imagen": "assets/img/carolina-herrera/carolina-herrera-bad-boy-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/bad-boy-eau-de-toilette-pimprod2016058",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2566627"
+  },
+  {
+    "id": "givenchy-irresistible-eau-de-parfum",
+    "marca": "Givenchy",
+    "nombre": "Irresistible",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "2.7 oz",
+    "notas": [
+      "pera",
+      "rosa",
+      "almizcle"
+    ],
+    "descripcion": "El matiz de pera da paso a la presencia de rosa. Un fondo de almizcle completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/givenchy/givenchy-irresistible-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/irresistible-eau-de-parfum-pimprod2016056",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2566487"
+  },
+  {
+    "id": "givenchy-gentleman-boisee-eau-de-parfum",
+    "marca": "Givenchy",
+    "nombre": "Gentleman Boisée",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.3 oz",
+    "notas": [
+      "pimienta negra",
+      "iris",
+      "sándalo"
+    ],
+    "descripcion": "Una fragancia donde pimienta negra y iris dibujan el carácter principal, con sándalo como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/givenchy/givenchy-gentleman-boisee-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/gentleman-boisee-eau-de-parfum-pimprod2020145",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2561998"
+  },
+  {
+    "id": "givenchy-gentleman-eau-de-parfum-reserve-privee-eau-de-parfum",
+    "marca": "Givenchy",
+    "nombre": "Gentleman Eau de Parfum Réserve Privée",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "6.7 oz",
+    "notas": [
+      "bergamota",
+      "whisky",
+      "iris"
+    ],
+    "descripcion": "Su perfil reúne bergamota, whisky y iris en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/givenchy/givenchy-gentleman-eau-de-parfum-reserve-privee-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/gentleman-eau-de-parfum-reserve-privee-pimprod2031535",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2616400"
+  },
+  {
+    "id": "givenchy-gentleman-society-eau-de-parfum",
+    "marca": "Givenchy",
+    "nombre": "Gentleman Society",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.3 oz",
+    "notas": [
+      "salvia",
+      "narciso",
+      "vetiver"
+    ],
+    "descripcion": "Una lectura de salvia con acentos de narciso y un cierre marcado por vetiver.",
+    "precio": null,
+    "imagen": "assets/img/givenchy/givenchy-gentleman-society-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/gentleman-society-eau-de-parfum-pimprod2037709",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2607540"
+  },
+  {
+    "id": "givenchy-l-interdit-eau-de-parfum",
+    "marca": "Givenchy",
+    "nombre": "L'Interdit",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "2.7 oz",
+    "notas": [
+      "flor de azahar",
+      "nardo",
+      "vetiver"
+    ],
+    "descripcion": "En esta composición, flor de azahar aporta el primer acento y nardo acompaña la presencia de vetiver.",
+    "precio": null,
+    "imagen": "assets/img/givenchy/givenchy-l-interdit-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/linterdit-eau-de-parfum-pimprod2012977",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2588645"
+  },
+  {
+    "id": "burberry-burberry-goddess-eau-de-parfum",
+    "marca": "Burberry",
+    "nombre": "Burberry Goddess",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "1.0 oz",
+    "notas": [
+      "vainilla",
+      "lavanda",
+      "benjuí"
+    ],
+    "descripcion": "El matiz de vainilla da paso a la presencia de lavanda. Un fondo de benjuí completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/burberry/burberry-burberry-goddess-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/burberry-goddess-eau-de-parfum-with-vanilla-lavender-pimprod2040465",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2612789"
+  },
+  {
+    "id": "burberry-her-elixir-de-parfum-elixir",
+    "marca": "Burberry",
+    "nombre": "Her Elixir de Parfum",
+    "genero": "Femenino",
+    "concentracion": "Elixir",
+    "tamano": "3.3 oz",
+    "notas": [
+      "fresas",
+      "jazmín",
+      "vainilla"
+    ],
+    "descripcion": "Una fragancia donde fresas y jazmín dibujan el carácter principal, con vainilla como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/burberry/burberry-her-elixir-de-parfum-elixir.webp",
+    "fuente": "https://www.ulta.com/p/her-elixir-de-parfum-with-dark-red-berries-jasmine-vanilla-pimprod2034780",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2599353"
+  },
+  {
+    "id": "burberry-her-eau-de-parfum",
+    "marca": "Burberry",
+    "nombre": "Her",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.3 oz",
+    "notas": [
+      "frutos rojos",
+      "jazmín",
+      "almizcle"
+    ],
+    "descripcion": "Su perfil reúne frutos rojos, jazmín y almizcle en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/burberry/burberry-her-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/her-eau-de-parfum-with-berries-amber-musk-pimprod2001011",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2534517"
+  },
+  {
+    "id": "burberry-hero-eau-de-parfum",
+    "marca": "Burberry",
+    "nombre": "Hero",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.3 oz",
+    "notas": [
+      "bergamota",
+      "incienso",
+      "cedro"
+    ],
+    "descripcion": "Una lectura de bergamota con acentos de incienso y un cierre marcado por cedro.",
+    "precio": null,
+    "imagen": "assets/img/burberry/burberry-hero-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/hero-eau-de-parfum-pimprod2034315",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2599236"
+  },
+  {
+    "id": "burberry-hero-eau-de-toilette",
+    "marca": "Burberry",
+    "nombre": "Hero",
+    "genero": "Masculino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "3.3 oz",
+    "notas": [
+      "pimienta negra",
+      "enebro",
+      "cedro"
+    ],
+    "descripcion": "En esta composición, pimienta negra aporta el primer acento y enebro acompaña la presencia de cedro.",
+    "precio": null,
+    "imagen": "assets/img/burberry/burberry-hero-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/hero-eau-de-toilette-pimprod2026906",
+    "origenImagen": "https://media.ultainc.com/i/ulta/2586735"
+  },
+  {
+    "id": "lattafa-khamrah-eau-de-parfum",
+    "marca": "Lattafa",
+    "nombre": "Khamrah",
+    "genero": "Unisex",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.38 oz",
+    "notas": [
+      "canela",
+      "dátiles",
+      "vainilla"
+    ],
+    "descripcion": "El matiz de canela da paso a la presencia de dátiles. Un fondo de vainilla completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/lattafa/lattafa-khamrah-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/khamrah-eau-de-parfum-mkt77007202",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77011172"
+  },
+  {
+    "id": "lattafa-khamrah-qahwa-eau-de-parfum",
+    "marca": "Lattafa",
+    "nombre": "Khamrah Qahwa",
+    "genero": "Unisex",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.38 oz",
+    "notas": [
+      "café",
+      "canela",
+      "vainilla"
+    ],
+    "descripcion": "Una fragancia donde café y canela dibujan el carácter principal, con vainilla como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/lattafa/lattafa-khamrah-qahwa-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/khamrah-qahwa-eau-de-parfum-mkt77007211",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77011181"
+  },
+  {
+    "id": "lattafa-yara-eau-de-perfume",
+    "marca": "Lattafa",
+    "nombre": "Yara",
+    "genero": "Femenino",
+    "concentracion": "Eau de Perfume",
+    "tamano": "3.38 oz",
+    "notas": [
+      "mandarina",
+      "flores blancas",
+      "vainilla"
+    ],
+    "descripcion": "Su perfil reúne mandarina, flores blancas y vainilla en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/lattafa/lattafa-yara-eau-de-perfume.webp",
+    "fuente": "https://www.ulta.com/p/yara-eau-de-perfume-natural-spray-mkt77007205",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77011175"
+  },
+  {
+    "id": "lattafa-angham-eau-de-parfum",
+    "marca": "Lattafa",
+    "nombre": "Angham",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.38 oz",
+    "notas": [
+      "jengibre",
+      "lavanda",
+      "vainilla"
+    ],
+    "descripcion": "Una lectura de jengibre con acentos de lavanda y un cierre marcado por vainilla.",
+    "precio": null,
+    "imagen": "assets/img/lattafa/lattafa-angham-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/angham-eau-de-parfum-mkt77007213",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77011183"
+  },
+  {
+    "id": "lattafa-pride-nebras-eau-de-parfum",
+    "marca": "Lattafa",
+    "nombre": "Pride Nebras",
+    "genero": "Unisex",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.38 oz",
+    "notas": [
+      "frambuesa",
+      "cacao",
+      "vainilla"
+    ],
+    "descripcion": "En esta composición, frambuesa aporta el primer acento y cacao acompaña la presencia de vainilla.",
+    "precio": null,
+    "imagen": "assets/img/lattafa/lattafa-pride-nebras-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/pride-nebras-eau-de-parfum-mkt77007199",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77011169"
+  },
+  {
+    "id": "afnan-9-pm-edition-parfum",
+    "marca": "Afnan",
+    "nombre": "9 PM",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "100 ml",
+    "notas": [
+      "manzana",
+      "lavanda",
+      "vainilla"
+    ],
+    "descripcion": "El matiz de manzana da paso a la presencia de lavanda. Un fondo de vainilla completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/afnan/afnan-9-pm-edition-parfum.webp",
+    "fuente": "https://www.ulta.com/p/9-pm-edition-men-mkt77006392",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77009959",
+    "fuentesAdicionales": [
+      "https://www.douglas.nl/nl/p/5010994432"
+    ]
+  },
+  {
+    "id": "afnan-turathi-blue-eau-de-parfum",
+    "marca": "Afnan",
+    "nombre": "Turathi Blue",
+    "genero": "Masculino",
+    "concentracion": "Eau De Parfum",
+    "tamano": "90 ml",
+    "notas": [
+      "pomelo",
+      "ámbar",
+      "maderas"
+    ],
+    "descripcion": "Una fragancia donde pomelo y ámbar dibujan el carácter principal, con maderas como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/afnan/afnan-turathi-blue-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/turathi-blue-eau-de-parfum-men-mkt77006391",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77009958",
+    "fuentesAdicionales": [
+      "https://us.afnan.com/products/turathi-blue-homme"
+    ]
+  },
+  {
+    "id": "afnan-9-pm-rebel-parfum",
+    "marca": "Afnan",
+    "nombre": "9 PM Rebel",
+    "genero": "Unisex",
+    "concentracion": "Extrait de Parfum",
+    "tamano": "3.38 oz",
+    "notas": [
+      "piña",
+      "manzana",
+      "ámbar"
+    ],
+    "descripcion": "Su perfil reúne piña, manzana y ámbar en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/afnan/afnan-9-pm-rebel-parfum.webp",
+    "fuente": "https://www.ulta.com/p/9-pm-rebel-unisex-extrait-de-parfum-mkt77009252",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77014583"
+  },
+  {
+    "id": "afnan-9-am-dive-eau-de-parfum",
+    "marca": "Afnan",
+    "nombre": "9 AM Dive",
+    "genero": "Masculino",
+    "concentracion": "Eau De Parfum",
+    "tamano": "3.4 oz",
+    "notas": [
+      "limón",
+      "menta",
+      "maderas"
+    ],
+    "descripcion": "Una lectura de limón con acentos de menta y un cierre marcado por maderas.",
+    "precio": null,
+    "imagen": "assets/img/afnan/afnan-9-am-dive-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/9-am-dive-eau-de-parfum-mkt77006401",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77009968"
+  },
+  {
+    "id": "afnan-supremacy-in-oud-eau-de-parfum",
+    "marca": "Afnan",
+    "nombre": "Supremacy in Oud",
+    "genero": "Unisex",
+    "concentracion": "Extrait de Parfum",
+    "tamano": "100 ml",
+    "notas": [
+      "azafrán",
+      "rosa",
+      "oud"
+    ],
+    "descripcion": "En esta composición, azafrán aporta el primer acento y rosa acompaña la presencia de oud.",
+    "precio": null,
+    "imagen": "assets/img/afnan/afnan-supremacy-in-oud-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/supremacy-in-oud-eau-de-parfum-mkt77006410",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77009977",
+    "fuentesAdicionales": [
+      "https://ci.afnan.com/products/supremacy-oud"
+    ]
+  },
+  {
+    "id": "armaf-club-de-nuit-intense-eau-de-toilette",
+    "marca": "Armaf",
+    "nombre": "Club de Nuit Intense",
+    "genero": "Masculino",
+    "concentracion": "Eau de Toilette",
+    "tamano": "3.6 oz",
+    "notas": [
+      "limón",
+      "grosella negra",
+      "abedul"
+    ],
+    "descripcion": "El matiz de limón da paso a la presencia de grosella negra. Un fondo de abedul completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/armaf/armaf-club-de-nuit-intense-eau-de-toilette.webp",
+    "fuente": "https://www.ulta.com/p/armaf-club-de-nuit-intense-eau-de-toilette-mkt77009826",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77015289"
+  },
+  {
+    "id": "armaf-club-de-nuit-iconic-extrait-de-parfum",
+    "marca": "Armaf",
+    "nombre": "Club de Nuit Iconic",
+    "genero": "Masculino",
+    "concentracion": "Extrait de Parfum",
+    "tamano": "2.37 oz",
+    "notas": [
+      "pomelo",
+      "pimienta rosa",
+      "incienso"
+    ],
+    "descripcion": "Una fragancia donde pomelo y pimienta rosa dibujan el carácter principal, con incienso como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/armaf/armaf-club-de-nuit-iconic-extrait-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/club-de-nuit-iconic-extrait-de-parfum-mkt77010205",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77015919"
+  },
+  {
+    "id": "armaf-club-de-nuit-untold-eau-de-parfum",
+    "marca": "Armaf",
+    "nombre": "Club de Nuit Untold",
+    "genero": "Unisex",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.6 oz",
+    "notas": [
+      "azafrán",
+      "jazmín",
+      "ámbar"
+    ],
+    "descripcion": "Su perfil reúne azafrán, jazmín y ámbar en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/armaf/armaf-club-de-nuit-untold-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/club-de-nuit-untold-eau-de-parfum-mkt77009796",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77015221"
+  },
+  {
+    "id": "armaf-odyssey-mandarin-sky-eau-de-parfum",
+    "marca": "Armaf",
+    "nombre": "Odyssey Mandarin Sky",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "3.4 oz",
+    "notas": [
+      "mandarina",
+      "caramelo",
+      "tonka"
+    ],
+    "descripcion": "Una lectura de mandarina con acentos de caramelo y un cierre marcado por tonka.",
+    "precio": null,
+    "imagen": "assets/img/armaf/armaf-odyssey-mandarin-sky-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/odyssey-mandarin-sky-eau-de-parfum-mkt77009825",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77015288"
+  },
+  {
+    "id": "armaf-club-de-nuit-maleka-eau-de-parfum",
+    "marca": "Armaf",
+    "nombre": "Club de Nuit Maleka",
+    "genero": "Femenino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "105 ml",
+    "notas": [
+      "lichi",
+      "iris",
+      "sándalo"
+    ],
+    "descripcion": "El lichi aporta un inicio luminoso, seguido por el iris aterciopelado y el calor del sándalo.",
+    "precio": null,
+    "imagen": "assets/img/armaf/armaf-club-de-nuit-maleka-eau-de-parfum.webp",
+    "fuente": "https://www.ulta.com/p/club-de-nuit-maleka-eau-de-parfum-mkt77009812",
+    "origenImagen": "https://media.ultainc.com/i/ulta/77015237",
+    "fuentesAdicionales": [
+      "https://www.armaf.ae/products/club-de-nuit-maleka"
+    ]
+  },
+  {
+    "id": "rasasi-hawas-for-him-eau-de-parfum",
+    "marca": "Rasasi",
+    "nombre": "Hawas for Him",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "100 ml",
+    "notas": [
+      "manzana",
+      "canela",
+      "ámbar gris"
+    ],
+    "descripcion": "El matiz de manzana da paso a la presencia de canela. Un fondo de ámbar gris completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/rasasi/rasasi-hawas-for-him-eau-de-parfum.webp",
+    "fuente": "https://www.rasasistore.co.uk/product/hawas-for-him",
+    "origenImagen": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/hawas-for-him.png?v=1794745304&width=640"
+  },
+  {
+    "id": "rasasi-hawas-ice-eau-de-parfum",
+    "marca": "Rasasi",
+    "nombre": "Hawas Ice",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "100 ml",
+    "notas": [
+      "menta",
+      "uva",
+      "almizcle"
+    ],
+    "descripcion": "Una fragancia donde menta y uva dibujan el carácter principal, con almizcle como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/rasasi/rasasi-hawas-ice-eau-de-parfum.webp",
+    "fuente": "https://www.rasasistore.co.uk/product/hawas-ice",
+    "origenImagen": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/hawas-ice.webp?v=1794336684&width=640"
+  },
+  {
+    "id": "rasasi-hawas-fire-eau-de-parfum",
+    "marca": "Rasasi",
+    "nombre": "Hawas Fire",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "100 ml",
+    "notas": [
+      "pimienta",
+      "lirio",
+      "pachulí"
+    ],
+    "descripcion": "Su perfil reúne pimienta, lirio y pachulí en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/rasasi/rasasi-hawas-fire-eau-de-parfum.webp",
+    "fuente": "https://www.rasasistore.co.uk/product/hawas-fire",
+    "origenImagen": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/hawas-fire.png?v=1794745245&width=640"
+  },
+  {
+    "id": "rasasi-la-yuqawam-pour-homme-eau-de-parfum",
+    "marca": "Rasasi",
+    "nombre": "La Yuqawam Pour Homme",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "75 ml",
+    "notas": [
+      "frambuesa",
+      "cuero",
+      "ámbar"
+    ],
+    "descripcion": "Una lectura de frambuesa con acentos de cuero y un cierre marcado por ámbar.",
+    "precio": null,
+    "imagen": "assets/img/rasasi/rasasi-la-yuqawam-pour-homme-eau-de-parfum.webp",
+    "fuente": "https://www.rasasistore.co.uk/product/la-yuqawam-pour-homme",
+    "origenImagen": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/la-yuqawam-pour-homme-1.jpg?v=1786949220&width=640"
+  },
+  {
+    "id": "rasasi-shuhrah-pour-homme-eau-de-parfum",
+    "marca": "Rasasi",
+    "nombre": "Shuhrah Pour Homme",
+    "genero": "Masculino",
+    "concentracion": "Eau de Parfum",
+    "tamano": "90 ml",
+    "notas": [
+      "tomate",
+      "rosa",
+      "cuero"
+    ],
+    "descripcion": "En esta composición, tomate aporta el primer acento y rosa acompaña la presencia de cuero.",
+    "precio": null,
+    "imagen": "assets/img/rasasi/rasasi-shuhrah-pour-homme-eau-de-parfum.webp",
+    "fuente": "https://www.rasasistore.co.uk/product/shuhrah-pour-homme",
+    "origenImagen": "https://cdn.shopify.com/s/files/1/1020/5170/9257/files/shuhrah-pour-homme-1.jpg?v=1786949195&width=640"
+  },
+  {
+    "id": "al-haramain-amber-oud-gold-edition-eau-de-parfum",
+    "marca": "Al Haramain",
+    "nombre": "Amber Oud Gold Edition",
+    "genero": "Unisex",
+    "concentracion": "Eau De Parfum",
+    "tamano": "120ml",
+    "notas": [
+      "melón",
+      "ámbar",
+      "almizcle"
+    ],
+    "descripcion": "El matiz de melón da paso a la presencia de ámbar. Un fondo de almizcle completa la composición.",
+    "precio": null,
+    "imagen": "assets/img/al-haramain/al-haramain-amber-oud-gold-edition-eau-de-parfum.webp",
+    "fuente": "https://shop.alharamainperfumes.com/eu/amber-oud-gold-edition-120-ml.html",
+    "origenImagen": "https://shop.alharamainperfumes.com/media/catalog/product/cache/b7d4f2576886d972e42cef71d8dbbed2/a/h/ahp1049_amber_oud_120ml_picture-02_1_.jpg"
+  },
+  {
+    "id": "al-haramain-detour-noir-eau-de-parfum",
+    "marca": "Al Haramain",
+    "nombre": "Detour Noir",
+    "genero": "Unisex",
+    "concentracion": "Eau De Parfum",
+    "tamano": "100ml",
+    "notas": [
+      "manzana",
+      "lavanda",
+      "vainilla"
+    ],
+    "descripcion": "Una fragancia donde manzana y lavanda dibujan el carácter principal, con vainilla como contrapunto.",
+    "precio": null,
+    "imagen": "assets/img/al-haramain/al-haramain-detour-noir-eau-de-parfum.webp",
+    "fuente": "https://shop.alharamainperfumes.com/eu/detour-noir.html",
+    "origenImagen": "https://shop.alharamainperfumes.com/media/catalog/product/cache/b7d4f2576886d972e42cef71d8dbbed2/a/h/ahp1882_solo.jpg"
+  },
+  {
+    "id": "al-haramain-amber-oud-ruby-edition-eau-de-parfum",
+    "marca": "Al Haramain",
+    "nombre": "Amber Oud Ruby Edition",
+    "genero": "Unisex",
+    "concentracion": "Eau De Parfum",
+    "tamano": "60ml",
+    "notas": [
+      "azafrán",
+      "jazmín",
+      "ámbar"
+    ],
+    "descripcion": "Su perfil reúne azafrán, jazmín y ámbar en una mezcla de contrastes pensada para explorar sobre la piel.",
+    "precio": null,
+    "imagen": "assets/img/al-haramain/al-haramain-amber-oud-ruby-edition-eau-de-parfum.webp",
+    "fuente": "https://shop.alharamainperfumes.com/eu/haramain-amber-oud-ruby-edition-60ml.html",
+    "origenImagen": "https://shop.alharamainperfumes.com/media/catalog/product/cache/b7d4f2576886d972e42cef71d8dbbed2/1/1/1148pn.jpg"
+  },
+  {
+    "id": "al-haramain-amber-oud-tobacco-edition-eau-de-parfum",
+    "marca": "Al Haramain",
+    "nombre": "Amber Oud Tobacco Edition",
+    "genero": "Unisex",
+    "concentracion": "Eau De Parfum",
+    "tamano": "100ml",
+    "notas": [
+      "tabaco",
+      "vainilla",
+      "especias"
+    ],
+    "descripcion": "Una lectura de tabaco con acentos de vainilla y un cierre marcado por especias.",
+    "precio": null,
+    "imagen": "assets/img/al-haramain/al-haramain-amber-oud-tobacco-edition-eau-de-parfum.webp",
+    "fuente": "https://shop.alharamainperfumes.com/eu/amber-oud-tobacco-100ml.html",
+    "origenImagen": "https://shop.alharamainperfumes.com/media/catalog/product/cache/b7d4f2576886d972e42cef71d8dbbed2/1/2/1218pn.jpg"
+  },
+  {
+    "id": "al-haramain-amber-oud-carbon-edition-eau-de-parfum",
+    "marca": "Al Haramain",
+    "nombre": "Amber Oud Carbon Edition",
+    "genero": "Unisex",
+    "concentracion": "Eau de Parfum",
+    "tamano": "60ml",
+    "notas": [
+      "bergamota",
+      "lavanda",
+      "maderas"
+    ],
+    "descripcion": "En esta composición, bergamota aporta el primer acento y lavanda acompaña la presencia de maderas.",
+    "precio": null,
+    "imagen": "assets/img/al-haramain/al-haramain-amber-oud-carbon-edition-eau-de-parfum.webp",
+    "fuente": "https://shop.alharamainperfumes.com/eu/haramain-amber-oud-carbon-edition-60ml-eau-de-parfum.html",
+    "origenImagen": "https://shop.alharamainperfumes.com/media/catalog/product/cache/b7d4f2576886d972e42cef71d8dbbed2/a/m/amberoud_carbon_bottle_1_.jpg"
+  }
+]
