@@ -331,7 +331,7 @@ fetch('./data/productos.json').then(r=>{if(!r.ok)throw Error();return r.json();}
   }
   initCart();
   render();
-}).catch(()=>{$('products').innerHTML="<p class='empty'>No se pudo cargar el catálogo. Abre el sitio desde un servidor web.</p>"});
+}).catch(()=>{$('products').innerHTML='<p class="empty">No se pudo cargar el catálogo. Abre el sitio desde un servidor web.</p>');});
 
 // Vista rápida
 function detail(id) {
